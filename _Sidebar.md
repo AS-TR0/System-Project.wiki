@@ -1,6 +1,6 @@
 function exec() {
     //Create the report
-    var report = Banana.Report.newReport('Report title');
+    var report = accounting.Report.newReport('Report title');
 
     //Add several paragraphs with some text
     report.addParagraph('This');
